@@ -1,22 +1,40 @@
-👋 ¡Hola! Soy Lautaro Ramos
-💻 Estudiante de Ingenieria Informatica | 📍 Argentina
+¡Hola! Soy Lautaro Ramos 👋
+
+🎓 Estudiante de tercer año de Ingeniería Informática en UADE, con interés en desarrollarme profesionalmente en Data Analytics y Business Intelligence.
+
+Actualmente estoy fortaleciendo mis conocimientos en análisis de datos, bases de datos y herramientas tecnológicas, con el objetivo de transformar datos en información útil para la toma de decisiones.
 
 🚀 Sobre mí
-🎓 Actualmente estudio en la Universidad de la Empresa (UADE).
 
-📚 Me interesa el desarrollo backend, los algoritmos y la resolución de problemas.
+🎓 Estudiante de Ingeniería Informática.
 
-🔍 Siempre estoy aprendiendo cosas nuevas, ¡y me encanta mejorar mis proyectos!
+📊 Interesado en Data Analytics y Business Intelligence.
 
-🛠️ Tecnologías y herramientas que uso
-<img src="https://skillicons.dev/icons?i=java,python,git,github,vscode,linux" alt="mis herramientas" />
+💻 Conocimientos de SQL, Python, Java y Excel.
 
-📚 Cursos y Formación Complementaria
+☁️ Formación introductoria en Google Cloud.
 
-🔹 El Camino Completo para Ser un Desarrollador Full Stack Web Development  
-Plataforma: Udemy | En curso (10%)  
-Tecnologías: HTML, CSS, JavaScript, Git, Node.js, Express, MongoDB, APIs REST, despliegue web.
-Más proyectos...	¡Estoy en camino de seguir subiendo más contenido!
+📚 En constante aprendizaje y desarrollo de nuevos proyectos.
+
+🎯 Buscando oportunidades para iniciar mi carrera profesional en el área de datos.
+
+🛠️ Tecnologías y herramientas
+
+Bases de datos: SQL.
+
+Lenguajes de programación: Python y Java.
+
+Análisis de datos: Excel.
+
+Cloud: Google Cloud.
+
+Herramientas: Git y GitHub.
+
+📂 Proyectos
+
+En este perfil encontrarás proyectos académicos y personales relacionados con programación, bases de datos y análisis de datos.
+
+Actualmente estoy trabajando en ampliar mi portfolio con proyectos de Data Analytics y Business Intelligence.
 
 📫 Contacto: +54 1139200262
 
